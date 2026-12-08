@@ -15,10 +15,18 @@ Statistical analysis for a telecom company, Megaline, comparing its two prepaid 
 - **Hypothesis 1:** average revenue differs between Surf and Ultimate. p ≈ 8.3e-14, so **reject H₀**.
 - **Hypothesis 2:** average revenue in the NY-NJ area differs from other regions. p ≈ 0.004, so **reject H₀**.
 
+## How to run
+```bash
+pip install -r requirements.txt
+jupyter notebook notebook.ipynb
+```
+The notebook expects the data at `/datasets/` (megaline_users.csv, megaline_calls.csv, megaline_messages.csv, megaline_internet.csv, megaline_plans.csv). The data belongs to TripleTen, so it isn't included here.
+
 ## Tools
 Python, pandas, NumPy, matplotlib, seaborn, SciPy (statistical tests), Jupyter Notebook
 
 ## Files
+- `requirements.txt`: Python packages needed
 - `notebook.ipynb`: the full analysis
 
 ---
